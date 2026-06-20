@@ -1,0 +1,23 @@
+body{
+font-family: Arial;
+width:500px;
+margin:auto;
+padding:20px;
+}
+
+input{
+display:block;
+margin-bottom:15px;
+width:100%;
+padding:8px;
+}
+
+button{
+padding:10px;
+}
+
+.resultado{
+margin-top:20px;
+background:#f0f0f0;
+padding:20px;
+}
