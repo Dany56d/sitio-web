@@ -1,14 +1,12 @@
-function prueba(){
+function validarNombre() {
+    const nombre = "Madisson Danisa Garcia Ramirez";
 
-let nombre = "Madisson Danisa Garcia Ramirez";
+    if (nombre === "Madisson Danisa Garcia Ramirez") {
+        console.log("Prueba Exitosa");
+        return true;
+    }
 
-if(nombre==="Madisson Danisa Garcia Ramirez"){
-console.log("Prueba exitosa");
-}
-else{
-console.log("Prueba fallida");
-}
-
+    return false;
 }
 
-prueba();
+console.assert(validarNombre() === true, "La prueba falló");
